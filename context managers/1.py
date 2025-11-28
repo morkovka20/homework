@@ -20,6 +20,9 @@ class Transactional():
         return False
 
 
+    print("hello")
+
+
 
 lst = [1, 2, 3]
 print(lst)
@@ -32,5 +35,7 @@ try:
         raise ValueError()
 except ValueError:
     print(f"catch error")
+
+print(lst)
 
 print(lst)
