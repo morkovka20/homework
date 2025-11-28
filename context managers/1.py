@@ -20,9 +20,6 @@ class Transactional():
         return False
 
 
-    print("hello")
-
-
 
 lst = [1, 2, 3]
 print(lst)
@@ -38,4 +35,3 @@ except ValueError:
 
 print(lst)
 
-print(lst)
