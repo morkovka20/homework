@@ -18,3 +18,4 @@ for inside in range(len(l)):
             rigth -= 1
     else:
         print(-1)
+# O(n^2) because two loops
